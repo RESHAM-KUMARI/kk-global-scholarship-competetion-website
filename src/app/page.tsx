@@ -5,6 +5,7 @@ import PrizeLevels from "@/components/PrizeLevels";
 import SubjectsSection from "@/components/SubjectsSection";
 import RulesSection from "@/components/RulesSection";
 import CompetitionStructure from "@/components/CompetitionStructure";
+import DualCompetitionTrack from "@/components/DualCompetitionTrack";
 
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <SubjectsSection />
       <RulesSection />
       <CompetitionStructure />
+      <DualCompetitionTrack/>
     </>
   );
 }
