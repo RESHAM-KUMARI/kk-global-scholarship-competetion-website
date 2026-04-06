@@ -68,7 +68,7 @@ export default function HeroSection() {
             playsInline
             className="absolute top-0 left-0 w-full h-full object-cover"
           >
-            <source src="/videos/live1.mp4" type="video/mp4" />
+            <source src="/videos/live4.mp4" type="video/mp4" />
           </video>
           {/* Enhanced Overlay Gradient */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent"></div>
