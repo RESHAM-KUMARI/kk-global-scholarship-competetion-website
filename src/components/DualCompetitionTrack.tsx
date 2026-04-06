@@ -176,7 +176,7 @@ export default function DualCompetitionTrack() {
           </div>
         </div>
 
-        {/* Grand Finale Banner */}
+        {/* Grand Finale Banner
         <div className="bg-gradient-to-r from-yellow-500 to-green-500 rounded-2xl p-8 text-center shadow-xl">
           <div className="flex flex-col items-center gap-4">
             <div className="inline-flex items-center gap-3 bg-white/20 px-6 py-2 rounded-full">
@@ -188,7 +188,7 @@ export default function DualCompetitionTrack() {
               Both paths converge at the National Level for the ultimate showdown
             </p>
           </div>
-        </div>
+        </div> */}
 
         {/* Journey Summary */}
         <div className="mt-8 text-center">
