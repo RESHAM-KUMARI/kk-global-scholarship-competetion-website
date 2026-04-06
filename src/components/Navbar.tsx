@@ -29,7 +29,7 @@ export default function Navbar() {
           
           {/* Logo Section - Using img tag */}
           <Link href="/" className="flex items-center group">
-            <div className="w-10 h-10 relative">
+            <div className="w-40 h-30 relative">
               <img
                 src="/images/logo.png"
                 alt="KK Padho India Logo"
