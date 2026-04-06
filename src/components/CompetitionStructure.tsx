@@ -1,5 +1,5 @@
 "use client";
-import { Users, GraduationCap, ArrowRight, Trophy, Eye, Users2, CheckCircle, TrendingUp, Globe, Zap, Scale, Receipt, Heart, DollarSign, BookOpen } from "lucide-react";
+import { Users, GraduationCap, ArrowRight, Trophy, Eye, Users2, CheckCircle, TrendingUp, Globe, Zap, Scale, Receipt, Heart, DollarSign, BookOpen, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -11,6 +11,8 @@ interface Rule {
   icon: any;
   color: string;
   bgColor: string;
+  gradient: string;
+  borderColor: string;
 }
 
 export default function CompetitionStructure() {
@@ -26,8 +28,10 @@ export default function CompetitionStructure() {
         { label: "participants", value: "5K+" }
       ],
       icon: Trophy,
-      color: "text-amber-600",
-      bgColor: "bg-amber-50"
+      color: "text-blue-600",
+      bgColor: "bg-blue-50",
+      gradient: "from-blue-500 to-blue-600",
+      borderColor: "border-blue-200"
     },
     {
       id: 2,
@@ -38,8 +42,10 @@ export default function CompetitionStructure() {
         { label: "mode", value: "Online/Offline" }
       ],
       icon: Scale,
-      color: "text-blue-600",
-      bgColor: "bg-blue-50"
+      color: "text-emerald-600",
+      bgColor: "bg-emerald-50",
+      gradient: "from-emerald-500 to-emerald-600",
+      borderColor: "border-emerald-200"
     },
     {
       id: 3,
@@ -50,8 +56,10 @@ export default function CompetitionStructure() {
         { label: "states", value: "All India" }
       ],
       icon: TrendingUp,
-      color: "text-emerald-600",
-      bgColor: "bg-emerald-50"
+      color: "text-purple-600",
+      bgColor: "bg-purple-50",
+      gradient: "from-purple-500 to-purple-600",
+      borderColor: "border-purple-200"
     },
     {
       id: 4,
@@ -62,8 +70,10 @@ export default function CompetitionStructure() {
         { label: "levels", value: "4 Levels" }
       ],
       icon: TrendingUp,
-      color: "text-purple-600",
-      bgColor: "bg-purple-50"
+      color: "text-amber-600",
+      bgColor: "bg-amber-50",
+      gradient: "from-amber-500 to-orange-500",
+      borderColor: "border-amber-200"
     },
     {
       id: 5,
@@ -75,7 +85,9 @@ export default function CompetitionStructure() {
       ],
       icon: Globe,
       color: "text-cyan-600",
-      bgColor: "bg-cyan-50"
+      bgColor: "bg-cyan-50",
+      gradient: "from-cyan-500 to-blue-500",
+      borderColor: "border-cyan-200"
     },
     {
       id: 6,
@@ -86,8 +98,10 @@ export default function CompetitionStructure() {
         { label: "type", value: "Level Based" }
       ],
       icon: Zap,
-      color: "text-yellow-600",
-      bgColor: "bg-yellow-50"
+      color: "text-rose-600",
+      bgColor: "bg-rose-50",
+      gradient: "from-rose-500 to-pink-500",
+      borderColor: "border-rose-200"
     },
     {
       id: 7,
@@ -99,7 +113,9 @@ export default function CompetitionStructure() {
       ],
       icon: Users2,
       color: "text-indigo-600",
-      bgColor: "bg-indigo-50"
+      bgColor: "bg-indigo-50",
+      gradient: "from-indigo-500 to-indigo-600",
+      borderColor: "border-indigo-200"
     },
     {
       id: 8,
@@ -110,8 +126,10 @@ export default function CompetitionStructure() {
         { label: "legal", value: "Govt Approved" }
       ],
       icon: Receipt,
-      color: "text-rose-600",
-      bgColor: "bg-rose-50"
+      color: "text-teal-600",
+      bgColor: "bg-teal-50",
+      gradient: "from-teal-500 to-teal-600",
+      borderColor: "border-teal-200"
     },
     {
       id: 9,
@@ -123,7 +141,9 @@ export default function CompetitionStructure() {
       ],
       icon: Heart,
       color: "text-pink-600",
-      bgColor: "bg-pink-50"
+      bgColor: "bg-pink-50",
+      gradient: "from-pink-500 to-rose-500",
+      borderColor: "border-pink-200"
     },
     {
       id: 10,
@@ -134,20 +154,22 @@ export default function CompetitionStructure() {
         { label: "legal", value: "Fully Compliant" }
       ],
       icon: DollarSign,
-      color: "text-green-600",
-      bgColor: "bg-green-50"
+      color: "text-lime-600",
+      bgColor: "bg-lime-50",
+      gradient: "from-lime-500 to-green-500",
+      borderColor: "border-lime-200"
     }
   ];
 
   return (
-    <div className="bg-gradient-to-b from-slate-50 to-white py-20">
+    <div className="bg-gradient-to-br from-slate-50 via-white to-slate-100 py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header Section with Gray-900 Box */}
         <div className="bg-gray-900 rounded-3xl p-12 mb-16 text-center shadow-xl">
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full backdrop-blur-sm">
-              <BookOpen className="h-4 w-4 text-yellow-400" />
+              <Sparkles className="h-4 w-4 text-yellow-400" />
               <span className="text-sm font-semibold text-white tracking-wide">SCHOLARSHIP RULES 2024</span>
             </div>
             
@@ -164,15 +186,15 @@ export default function CompetitionStructure() {
             </p>
             
             <div className="flex flex-wrap justify-center gap-4 mt-6">
-              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
+              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full backdrop-blur-sm">
                 <GraduationCap className="h-4 w-4 text-blue-400" />
                 <span className="text-sm text-gray-300">10+ Scholarship Rules</span>
               </div>
-              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
+              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full backdrop-blur-sm">
                 <Trophy className="h-4 w-4 text-yellow-400" />
                 <span className="text-sm text-gray-300">Up to ₹1 Crore Prize</span>
               </div>
-              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
+              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full backdrop-blur-sm">
                 <Globe className="h-4 w-4 text-purple-400" />
                 <span className="text-sm text-gray-300">Pan India Participation</span>
               </div>
@@ -181,54 +203,58 @@ export default function CompetitionStructure() {
         </div>
 
         {/* Rules Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-6 mb-12">
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
           {rules.map((rule) => {
             const Icon = rule.icon;
             return (
               <div 
                 key={rule.id}
-                className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-100"
+                className={`group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 border ${rule.borderColor}`}
               >
                 <div className="p-6">
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex items-center gap-3">
-                      <div className={`p-2 rounded-xl ${rule.bgColor}`}>
+                      <div className={`p-3 rounded-xl ${rule.bgColor} group-hover:scale-110 transition-transform duration-300`}>
                         <Icon className={`h-5 w-5 ${rule.color}`} />
                       </div>
                       <div>
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-2 flex-wrap">
                           <h3 className="text-lg font-bold text-slate-800">{rule.title}</h3>
-                          <span className={`text-xs font-mono ${rule.color}`}>Rule #{rule.id}</span>
+                          <span className={`text-xs font-mono px-2 py-0.5 rounded-full ${rule.bgColor} ${rule.color}`}>
+                            Rule #{rule.id}
+                          </span>
                         </div>
-                        <p className="text-xs text-slate-400">• Updated 2024</p>
+                        <p className="text-xs text-slate-400 mt-1">Updated 2024</p>
                       </div>
                     </div>
-                    <span className="text-2xl font-bold text-slate-200">#{rule.id}</span>
+                    <div className={`w-8 h-8 rounded-full ${rule.bgColor} flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300`}>
+                      <span className={`text-xs font-bold ${rule.color}`}>#{rule.id}</span>
+                    </div>
                   </div>
                   
-                  <p className="text-sm text-slate-600 mb-4 line-clamp-3">
+                  <p className="text-sm text-slate-600 mb-4 line-clamp-3 leading-relaxed">
                     {rule.description}
                   </p>
                   
-                  <div className="flex flex-wrap gap-3 mb-4">
+                  <div className="flex flex-wrap gap-2 mb-4">
                     {rule.stats.map((stat, idx) => (
-                      <div key={idx} className={`flex items-center gap-1.5 px-2 py-1 rounded-full ${rule.bgColor}`}>
-                        <span className={`text-xs font-semibold ${rule.color}`}>{stat.value}</span>
+                      <div key={idx} className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full ${rule.bgColor}`}>
+                        <span className={`text-xs font-bold ${rule.color}`}>{stat.value}</span>
                         <span className="text-xs text-slate-500">{stat.label}</span>
                       </div>
                     ))}
-                    <div className="flex items-center gap-1.5 px-2 py-1 rounded-full bg-green-50">
+                    <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-green-50">
                       <CheckCircle className="h-3 w-3 text-green-600" />
-                      <span className="text-xs text-green-600 font-medium">Verified Rule</span>
+                      <span className="text-xs text-green-600 font-medium">Verified</span>
                     </div>
                   </div>
                   
                   <button
                     onClick={() => setSelectedRule(rule)}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors"
+                    className={`inline-flex items-center gap-2 text-sm font-semibold transition-all duration-300 group/btn ${rule.color} hover:opacity-80`}
                   >
-                    Learn More
-                    <ArrowRight className="h-4 w-4" />
+                    <span>Learn More</span>
+                    <ArrowRight className="h-4 w-4 group-hover/btn:translate-x-1 transition-transform duration-300" />
                   </button>
                 </div>
               </div>
@@ -237,11 +263,13 @@ export default function CompetitionStructure() {
         </div>
 
         {/* Grand Finale Banner */}
-        <div className="bg-gradient-to-r from-amber-400 to-orange-500 rounded-2xl p-6 text-center">
+        <div className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 rounded-2xl p-8 text-center shadow-xl hover:shadow-2xl transition-all duration-300">
           <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-            <Trophy className="h-8 w-8 text-white" />
-            <span className="text-xl font-bold text-white">GRAND FINALE: National Champion Crowned</span>
-            <ArrowRight className="h-6 w-6 text-white" />
+            <div className="bg-white/20 p-3 rounded-full">
+              <Trophy className="h-8 w-8 text-white" />
+            </div>
+            <span className="text-xl font-bold text-white tracking-wide">GRAND FINALE: National Champion Crowned</span>
+            <ArrowRight className="h-6 w-6 text-white animate-pulse" />
           </div>
         </div>
       </div>
@@ -262,7 +290,7 @@ export default function CompetitionStructure() {
               </div>
               <button 
                 onClick={() => setSelectedRule(null)}
-                className="text-slate-400 hover:text-slate-600 text-2xl"
+                className="text-slate-400 hover:text-slate-600 text-2xl transition-colors"
               >
                 ×
               </button>
@@ -289,7 +317,7 @@ export default function CompetitionStructure() {
             
             <button
               onClick={() => setSelectedRule(null)}
-              className="w-full px-4 py-3 bg-slate-800 text-white rounded-xl hover:bg-slate-700 transition-colors"
+              className="w-full px-4 py-3 bg-slate-800 text-white rounded-xl hover:bg-slate-700 transition-all duration-300 hover:shadow-lg"
             >
               Close
             </button>
