@@ -53,22 +53,22 @@ export default function HeroSection() {
     { 
       icon: Trophy, 
       title: "1Kg Pure Gold Trophy", 
-      color: "text-amber-400",
-      gradient: "from-amber-500 to-yellow-500",
+      color: "text-blue-400",
+      gradient: "from-blue-500 to-cyan-500",
       description: "Premium Quality" 
     },
     { 
       icon: Star, 
       title: "1932 Crorepatis", 
-      color: "text-emerald-400",
-      gradient: "from-emerald-500 to-teal-500",
+      color: "text-purple-400",
+      gradient: "from-purple-500 to-pink-500",
       description: "Life Changing Prize" 
     },
     { 
       icon: Crown, 
       title: "Govt. Of India Approved", 
-      color: "text-indigo-400",
-      gradient: "from-indigo-500 to-purple-500",
+      color: "text-emerald-400",
+      gradient: "from-emerald-500 to-teal-500",
       description: "Official Recognition" 
     },
   ];
@@ -103,37 +103,37 @@ export default function HeroSection() {
 
         <div className="relative z-10">
           <div className="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8 min-h-screen flex items-center">
-            <div className="w-full">
-              {/* Badge */}
-              <div className="inline-block mb-6 animate-fade-in">
-                <div className="bg-white/10 backdrop-blur-md rounded-full px-5 py-1.5 border border-white/20">
-                  <span className="text-amber-400 font-medium text-sm">🏆 2024 Edition • Limited Slots Available</span>
+            <div className="w-full text-center">
+              {/* Badge - Centered */}
+              <div className="mb-6 animate-fade-in">
+                <div className="bg-white/10 backdrop-blur-md rounded-full px-5 py-1.5 border border-white/20 inline-block">
+                  <span className="text-blue-400 font-medium text-sm">🏆 2024 Edition • Limited Slots Available</span>
                 </div>
               </div>
               
-              {/* Main Heading - Smaller Text */}
+              {/* Main Heading - Centered */}
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-5 animate-slide-up">
-                <span className="bg-gradient-to-r from-amber-400 to-yellow-500 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-blue-400 to-cyan-500 bg-clip-text text-transparent">
                   KK PADHO INDIA
                 </span>
                 <br />
                 <span className="text-white text-2xl md:text-3xl">PRESENTS</span>
                 <br />
-                <span className="bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent text-3xl md:text-4xl">
+                <span className="bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent text-3xl md:text-4xl">
                   GLOBAL SCHOLARSHIP
                 </span>
                 <br />
                 <span className="text-white text-3xl md:text-4xl">COMPETITION</span>
               </h1>
               
-              {/* Description - Smaller */}
-              <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl animate-slide-up-delay-1">
+              {/* Description - Centered */}
+              <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto animate-slide-up-delay-1">
                 1932 Candidates Will Become Crorepatis in this Competition.
-                <span className="block text-amber-400 text-base mt-2">Join the revolution in education!</span>
+                <span className="block text-blue-400 text-base mt-2">Join the revolution in education!</span>
               </p>
               
-              {/* Stats Cards - Smaller */}
-              <div className="flex flex-wrap justify-start gap-5 mb-10 animate-slide-up-delay-2">
+              {/* Stats Cards - Centered */}
+              <div className="flex flex-wrap justify-center gap-5 mb-10 animate-slide-up-delay-2">
                 {stats.map((stat, idx) => {
                   const Icon = stat.icon;
                   return (
@@ -149,11 +149,11 @@ export default function HeroSection() {
                 })}
               </div>
 
-              {/* CTA Buttons */}
-              <div className="flex flex-wrap gap-4 animate-slide-up-delay-3">
+              {/* CTA Buttons - Centered */}
+              <div className="flex flex-wrap justify-center gap-4 animate-slide-up-delay-3">
                 <Link
                   href="/get-exam"
-                  className="group relative inline-flex items-center px-7 py-3 bg-gradient-to-r from-amber-500 to-yellow-500 text-gray-900 font-semibold rounded-full hover:from-amber-400 hover:to-yellow-400 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
+                  className="group relative inline-flex items-center px-7 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold rounded-full hover:from-blue-400 hover:to-cyan-400 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
                 >
                   <span className="relative z-10 flex items-center gap-2 text-sm md:text-base">
                     Get Exam Now
@@ -170,26 +170,26 @@ export default function HeroSection() {
                 </Link>
               </div>
 
-              {/* Countdown Timer - Smaller */}
+              {/* Countdown Timer - Centered */}
               <div className="mt-10 animate-slide-up-delay-3">
                 <div className="bg-white/10 backdrop-blur-md rounded-xl p-3 inline-flex items-center gap-4 border border-white/20">
                   <div className="text-center">
-                    <div className="text-xl font-bold text-amber-400">{timeLeft.days}</div>
+                    <div className="text-xl font-bold text-blue-400">{timeLeft.days}</div>
                     <div className="text-xs text-gray-300">Days</div>
                   </div>
                   <div className="text-xl font-bold text-white">:</div>
                   <div className="text-center">
-                    <div className="text-xl font-bold text-amber-400">{String(timeLeft.hours).padStart(2, '0')}</div>
+                    <div className="text-xl font-bold text-blue-400">{String(timeLeft.hours).padStart(2, '0')}</div>
                     <div className="text-xs text-gray-300">Hours</div>
                   </div>
                   <div className="text-xl font-bold text-white">:</div>
                   <div className="text-center">
-                    <div className="text-xl font-bold text-amber-400">{String(timeLeft.minutes).padStart(2, '0')}</div>
+                    <div className="text-xl font-bold text-blue-400">{String(timeLeft.minutes).padStart(2, '0')}</div>
                     <div className="text-xs text-gray-300">Minutes</div>
                   </div>
                   <div className="text-xl font-bold text-white">:</div>
                   <div className="text-center">
-                    <div className="text-xl font-bold text-amber-400">{String(timeLeft.seconds).padStart(2, '0')}</div>
+                    <div className="text-xl font-bold text-blue-400">{String(timeLeft.seconds).padStart(2, '0')}</div>
                     <div className="text-xs text-gray-300">Seconds</div>
                   </div>
                   <div className="ml-3 text-xs text-gray-300">Registration Closing Soon!</div>
