@@ -1,81 +1,83 @@
 "use client";
 import { useState } from "react";
-import { Trophy, Star, Medal, Crown, Zap, BookOpen } from "lucide-react";
+import { Trophy, Star, Medal, Crown, Zap, Award, ExternalLink, Sparkles } from "lucide-react";
 
-interface SubjectLevel {
+interface Level {
   level: number;
   name: string;
-  subjects: string[];
+  title: string;
   icon: any;
   color: string;
+  bgLight: string;
   prize: string;
   candidates: string;
   examType: string;
+  badge: string;
 }
 
-export default function SubjectsSection() {
-  const [selectedSubject, setSelectedSubject] = useState<string | null>(null);
+export default function PrizeLevels() {
+  const [selectedLevel, setSelectedLevel] = useState<Level | null>(null);
 
-  const levels: SubjectLevel[] = [
+  const levels: Level[] = [
     {
       level: 1,
-      name: "School & College Level",
-      subjects: [
-        "Flower", "Vegetable", "Fish", "Math's", "Synonym",
-        "Words", "First Women India", "First India", "First Bengal", "GK"
-      ],
+      name: "Champion's Glory",
+      title: "School & College Level",
       icon: Trophy,
       color: "text-amber-600",
+      bgLight: "bg-amber-50",
       prize: "₹1,00,000",
       candidates: "1,93,821 Candidates",
-      examType: "Online Exam"
+      examType: "Online Exam",
+      badge: "#1stLevel"
     },
     {
       level: 2,
-      name: "Block Level",
-      subjects: [
-        "National Flag", "National Bird", "National Animal", "National Anthem",
-        "Government Projects", "Phrasal Verbs", "Human Body", "GK"
-      ],
+      name: "Rising Star",
+      title: "Block Level Championship",
       icon: Star,
       color: "text-sky-600",
+      bgLight: "bg-sky-50",
       prize: "₹2,00,000",
-      candidates: "50,000+ Candidates",
-      examType: "Online Exam"
+      candidates: "10,971 Candidates",
+      examType: "Online Exam",
+      badge: "#2ndLevel"
     },
     {
       level: 3,
-      name: "District Level",
-      subjects: [
-        "All Prime Minister", "All Chief Minister", "Full Form", "World First",
-        "National Agencies", "Pseudonym", "Indian Dances", "Capital & Currency",
-        "Awards", "News Agencies", "Games", "GK"
-      ],
+      name: "Future Icon",
+      title: "District Level Battle",
       icon: Medal,
       color: "text-emerald-600",
+      bgLight: "bg-emerald-50",
       prize: "₹10,00,000",
-      candidates: "10,000+ Candidates",
-      examType: "Offline Exam"
+      candidates: "9,039 Candidates",
+      examType: "Offline Exam",
+      badge: "#3rdLevel"
     },
     {
       level: 4,
-      name: "State Level",
-      subjects: ["GK", "Academy", "Current Affairs", "Indian Politics"],
+      name: "Ultimate Champion",
+      title: "State Level Showdown",
       icon: Crown,
       color: "text-indigo-600",
+      bgLight: "bg-indigo-50",
       prize: "₹1,00,00,000",
       candidates: "1,900 Candidates",
-      examType: "Grand Championship"
+      examType: "Grand Championship",
+      badge: "#4thLevel"
     },
     {
       level: 5,
-      name: "National Level",
-      subjects: ["All Subjects", "Advanced GK", "Current Affairs", "International Relations"],
+      name: "Grand Master",
+      title: "National Level Finale",
       icon: Zap,
       color: "text-rose-600",
-      prize: "₹1,00,00,000",
-      candidates: "636 Candidates",
-      examType: "Final Battle"
+      bgLight: "bg-rose-50",
+      prize: "₹2,00,00,000",
+      candidates: "29 Candidates",
+      examType: "Grand Semi Final",
+      badge: "#5thLevel"
     }
   ];
 
@@ -86,14 +88,15 @@ export default function SubjectsSection() {
         {/* Header Box - Gray 900 */}
         <div className="bg-gray-900 rounded-3xl p-10 mb-16 text-center shadow-xl">
           <div className="space-y-3">
-            <span className="inline-block px-4 py-1 bg-white/10 rounded-full text-sm font-medium text-white">
-              📚 KNOWLEDGE PATH
+            <span className="inline-flex items-center gap-2 px-4 py-1 bg-white/10 rounded-full text-sm font-medium text-white">
+              <Sparkles className="h-4 w-4" />
+              PRIZE PARADISE
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-white">
-              Unlock Knowledge at <span className="text-blue-400">Every Step</span>
+              Level Up & <span className="text-blue-400">Win Big</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              5 Levels • 50+ Subjects • Grand Prize
+              5 Levels • Grand Prize Pool • Become a Crorepati
             </p>
           </div>
         </div>
@@ -105,51 +108,47 @@ export default function SubjectsSection() {
             return (
               <div 
                 key={level.level} 
-                className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300"
+                className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
               >
                 {/* Level Header */}
-                <div className="bg-gray-50 p-5 border-b border-gray-100">
-                  <div className="flex items-center justify-between mb-2">
-                    <div className="flex items-center gap-2">
-                      <Icon className={`h-6 w-6 ${level.color}`} />
-                      <h3 className="text-xl font-bold text-gray-800">Level {level.level}</h3>
-                    </div>
-                    <span className={`text-xs font-semibold px-2 py-1 rounded-full ${level.color.replace('text', 'bg')} bg-opacity-10`} style={{ backgroundColor: `${level.color.replace('text', '')}20` }}>
-                      {level.examType}
+                <div className={`${level.bgLight} p-6 text-center border-b border-gray-100`}>
+                  <div className="flex justify-between items-start mb-3">
+                    <span className={`text-xs font-bold ${level.color} uppercase tracking-wide`}>
+                      Level {level.level}
                     </span>
+                    <span className="text-xs text-gray-400 font-mono">{level.badge}</span>
                   </div>
-                  <p className="text-gray-600 font-medium">{level.name}</p>
+                  <Icon className={`h-12 w-12 ${level.color} mx-auto mb-3`} />
+                  <h3 className="text-xl font-bold text-gray-800 mb-1">{level.name}</h3>
+                  <p className="text-sm text-gray-500">{level.title}</p>
                 </div>
-
-                {/* Prize Info */}
-                <div className="p-5 bg-white border-b border-gray-100">
-                  <div className="text-center">
-                    <p className="text-3xl font-bold text-gray-800 mb-1">{level.prize}</p>
-                    <p className="text-sm text-gray-500">{level.candidates}</p>
+                
+                {/* Prize Pool */}
+                <div className="p-6 text-center border-b border-gray-100">
+                  <p className="text-xs text-gray-400 uppercase tracking-wide mb-2">Prize Pool</p>
+                  <div className="flex items-center justify-center gap-2 mb-2">
+                    <Trophy className="h-6 w-6 text-yellow-500" />
+                    <p className="text-3xl font-bold text-gray-800">{level.prize}</p>
                   </div>
+                  <p className="text-sm text-gray-500">{level.candidates}</p>
                 </div>
-
-                {/* Subjects List */}
-                <div className="p-5">
-                  <p className="text-sm font-semibold text-gray-700 mb-3">Subjects Covered:</p>
-                  <div className="space-y-2 max-h-64 overflow-y-auto">
-                    {level.subjects.map((subject, idx) => (
-                      <button
-                        key={idx}
-                        onClick={() => setSelectedSubject(subject)}
-                        className="w-full text-left px-3 py-2 hover:bg-gray-50 rounded-lg transition-colors flex items-center justify-between group"
-                      >
-                        <span className="text-sm text-gray-600">{subject}</span>
-                        <BookOpen className="h-3 w-3 text-gray-300 group-hover:text-gray-500" />
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                {/* View Details Button */}
-                <div className="p-5 pt-0">
-                  <button className="w-full px-4 py-2 bg-gray-50 hover:bg-gray-100 text-gray-700 text-sm font-medium rounded-xl transition-colors">
-                    View Full Syllabus →
+                
+                {/* Buttons */}
+                <div className="p-6 space-y-3">
+                  <button 
+                    onClick={() => window.location.href = '/online-exam'}
+                    className="w-full px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors flex items-center justify-center gap-2"
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                    {level.examType}
+                  </button>
+                  
+                  <button 
+                    onClick={() => setSelectedLevel(level)}
+                    className="w-full px-4 py-2.5 bg-gray-50 hover:bg-gray-100 text-gray-700 text-sm font-semibold rounded-xl transition-colors flex items-center justify-center gap-2"
+                  >
+                    <Award className="h-4 w-4" />
+                    All Prizes →
                   </button>
                 </div>
               </div>
@@ -158,75 +157,104 @@ export default function SubjectsSection() {
         </div>
 
         {/* Prize Distribution Banner */}
-        <div className="bg-gradient-to-r from-gray-100 to-gray-200 rounded-2xl p-8 text-center">
+        <div className="bg-gradient-to-r from-gray-50 to-gray-100 rounded-2xl p-8 text-center border border-gray-200">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-3">
-              <div className="w-1 h-12 bg-blue-500 rounded-full"></div>
+              <div className="w-1 h-12 bg-gradient-to-b from-amber-500 to-rose-500 rounded-full"></div>
               <div className="text-left">
                 <p className="text-sm text-gray-500 font-medium">Total Prize Pool</p>
-                <p className="text-2xl font-bold text-gray-800">₹11.65 CRORE+</p>
+                <p className="text-2xl font-bold text-gray-800">₹3.13 CRORE+</p>
               </div>
             </div>
             
             <div className="flex items-center gap-3">
-              <div className="w-1 h-12 bg-blue-500 rounded-full"></div>
+              <div className="w-1 h-12 bg-gradient-to-b from-amber-500 to-rose-500 rounded-full"></div>
               <div className="text-left">
                 <p className="text-sm text-gray-500 font-medium">Total Winners</p>
-                <p className="text-2xl font-bold text-gray-800">636 Students</p>
+                <p className="text-2xl font-bold text-gray-800">2,00,000+</p>
               </div>
             </div>
             
             <div className="flex items-center gap-3">
-              <div className="w-1 h-12 bg-blue-500 rounded-full"></div>
+              <div className="w-1 h-12 bg-gradient-to-b from-amber-500 to-rose-500 rounded-full"></div>
               <div className="text-left">
-                <p className="text-sm text-gray-500 font-medium">Registration</p>
+                <p className="text-sm text-gray-500 font-medium">Registration Status</p>
                 <p className="text-2xl font-bold text-green-600">Open Now 🔥</p>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Level Legend */}
-        <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm">
-          <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
-            <Trophy className="h-3 w-3 text-amber-600" />
-            <span className="text-gray-600">Level 1</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
-            <Star className="h-3 w-3 text-sky-600" />
-            <span className="text-gray-600">Level 2</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
-            <Medal className="h-3 w-3 text-emerald-600" />
-            <span className="text-gray-600">Level 3</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
-            <Crown className="h-3 w-3 text-indigo-600" />
-            <span className="text-gray-600">Level 4</span>
-          </div>
-          <div className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
-            <Zap className="h-3 w-3 text-rose-600" />
-            <span className="text-gray-600">Level 5</span>
-          </div>
+        {/* Level Tags */}
+        <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm">
+          {levels.map((level) => (
+            <div key={level.level} className="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-100">
+              <level.icon className={`h-3 w-3 ${level.color}`} />
+              <span className="text-gray-600">Level {level.level}</span>
+            </div>
+          ))}
         </div>
       </div>
 
-      {/* Subject Modal */}
-      {selectedSubject && (
+      {/* All Prizes Modal */}
+      {selectedLevel && (
         <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
-          <div className="bg-white rounded-2xl max-w-md w-full p-6">
-            <h3 className="text-xl font-bold text-gray-800 mb-2">Subject Details</h3>
-            <p className="text-gray-600 mb-4">You selected: <span className="font-semibold">{selectedSubject}</span></p>
-            <p className="text-sm text-gray-500 mb-6">This subject will be covered in the exam according to the level syllabus.</p>
+          <div className="bg-white rounded-2xl max-w-md w-full p-6 animate-fadeIn">
+            <div className="text-center mb-4">
+              <selectedLevel.icon className={`h-12 w-12 ${selectedLevel.color} mx-auto mb-3`} />
+              <h3 className="text-2xl font-bold text-gray-800">{selectedLevel.name}</h3>
+              <p className="text-gray-500">{selectedLevel.title}</p>
+            </div>
+            
+            <div className="space-y-3 border-t border-b border-gray-100 py-4 my-4">
+              <div className="flex justify-between items-center">
+                <span className="text-gray-600">🥇 1st Prize</span>
+                <span className="font-bold text-gray-800">{selectedLevel.prize}</span>
+              </div>
+              <div className="flex justify-between items-center">
+                <span className="text-gray-600">🥈 2nd Prize</span>
+                <span className="font-bold text-gray-800">₹{parseInt(selectedLevel.prize.replace(/[^0-9]/g, '')) * 0.5}</span>
+              </div>
+              <div className="flex justify-between items-center">
+                <span className="text-gray-600">🥉 3rd Prize</span>
+                <span className="font-bold text-gray-800">₹{parseInt(selectedLevel.prize.replace(/[^0-9]/g, '')) * 0.25}</span>
+              </div>
+              <div className="flex justify-between items-center">
+                <span className="text-gray-600">🎯 Participation</span>
+                <span className="font-bold text-gray-800">Certificate & Merchandise</span>
+              </div>
+            </div>
+            
+            <div className="text-center mb-4">
+              <p className="text-sm text-gray-500">Total {selectedLevel.candidates}</p>
+              <p className="text-xs text-gray-400 mt-1">{selectedLevel.badge}</p>
+            </div>
+            
             <button
-              onClick={() => setSelectedSubject(null)}
-              className="w-full px-4 py-2 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition-colors"
+              onClick={() => setSelectedLevel(null)}
+              className="w-full px-4 py-2.5 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition-colors"
             >
               Close
             </button>
           </div>
         </div>
       )}
+
+      <style jsx>{`
+        @keyframes fadeIn {
+          from {
+            opacity: 0;
+            transform: scale(0.95);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+        .animate-fadeIn {
+          animation: fadeIn 0.2s ease-out;
+        }
+      `}</style>
     </div>
   );
 }
