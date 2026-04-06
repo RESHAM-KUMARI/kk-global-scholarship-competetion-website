@@ -48,7 +48,7 @@ export default function DemoQuestionPage() {
     return (
       <div className="min-h-screen bg-gray-50 py-12 px-4">
         <div className="max-w-2xl mx-auto text-center">
-          <Link href="/" className="inline-flex items-center gap-2 text-gray-600 mb-8 hover:text-blue-600">
+          <Link href="/#award-section" className="inline-flex items-center gap-2 text-gray-600 mb-8 hover:text-blue-600">
             <ArrowLeft className="h-5 w-5" /> Back
           </Link>
           <div className="bg-white rounded-2xl p-8 shadow-lg">
@@ -66,7 +66,7 @@ export default function DemoQuestionPage() {
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-4">
       <div className="max-w-2xl mx-auto">
-        <Link href="/" className="inline-flex items-center gap-2 text-gray-600 mb-8 hover:text-blue-600">
+        <Link href="/#award-section" className="inline-flex items-center gap-2 text-gray-600 mb-8 hover:text-blue-600">
           <ArrowLeft className="h-5 w-5" /> Back to Award Section
         </Link>
         
