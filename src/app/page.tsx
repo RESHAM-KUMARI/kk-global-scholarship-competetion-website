@@ -6,6 +6,7 @@ import SubjectsSection from "@/components/SubjectsSection";
 import RulesSection from "@/components/RulesSection";
 import CompetitionStructure from "@/components/CompetitionStructure";
 
+
 export default function Home() {
   return (
     <>
