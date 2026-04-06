@@ -177,7 +177,7 @@ export default function DualCompetitionTrack() {
         </div>
 
         {/* Grand Finale Banner */}
-        <div className="bg-gradient-to-r from-yellow-500 to-orange-500 rounded-2xl p-8 text-center shadow-xl">
+        <div className="bg-gradient-to-r from-yellow-500 to-green-500 rounded-2xl p-8 text-center shadow-xl">
           <div className="flex flex-col items-center gap-4">
             <div className="inline-flex items-center gap-3 bg-white/20 px-6 py-2 rounded-full">
               <Trophy className="h-6 w-6 text-white" />
