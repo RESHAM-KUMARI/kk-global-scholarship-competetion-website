@@ -1,7 +1,7 @@
 import { Trophy, Star, Medal, Crown, LucideIcon } from "lucide-react";
 
 interface Level {
-  level: number;
+  levelName: string;
   name: string;
   title: string;
   prize: string;
@@ -14,7 +14,7 @@ interface Level {
 export default function PrizeLevels() {
   const levels: Level[] = [
     {
-      level: 1,
+      levelName: "School & College Level",
       name: "School & College Level",
       title: "Online Round",
       prize: "₹50,000",
@@ -24,7 +24,7 @@ export default function PrizeLevels() {
       bgColor: "bg-amber-50",
     },
     {
-      level: 2,
+      levelName: "Block Level",
       name: "Block Level",
       title: "Online Round",
       prize: "₹1,00,000",
@@ -34,7 +34,7 @@ export default function PrizeLevels() {
       bgColor: "bg-sky-50",
     },
     {
-      level: 3,
+      levelName: "District Level",
       name: "District Level",
       title: "Offline Round",
       prize: "₹5,00,000",
@@ -44,7 +44,7 @@ export default function PrizeLevels() {
       bgColor: "bg-emerald-50",
     },
     {
-      level: 4,
+      levelName: "Final Level",
       name: "Final Level",
       title: "National Level (Offline)",
       prize: "₹1,00,00,000",
@@ -82,17 +82,17 @@ export default function PrizeLevels() {
 
         {/* Levels Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-          {levels.map((level) => {
+          {levels.map((level, index) => {
             const Icon = level.icon;
             return (
               <div 
-                key={level.level} 
+                key={index} 
                 className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300"
               >
-                {/* Level Number */}
+                {/* Level Header */}
                 <div className={`${level.bgColor} p-4 text-center border-b border-gray-100`}>
                   <span className={`text-sm font-semibold ${level.color}`}>
-                    LEVEL {level.level}
+                    {level.levelName}
                   </span>
                 </div>
                 
