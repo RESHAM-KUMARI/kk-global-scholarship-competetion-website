@@ -103,7 +103,6 @@ export default function PrizeLevels() {
   };
 
   const handleStartExam = (level: Level) => {
-    // Redirect to exam page or open exam
     window.open(level.examLink, '_blank');
     setShowExamModal(null);
   };
@@ -112,31 +111,30 @@ export default function PrizeLevels() {
     <div className="bg-gradient-to-br from-slate-50 via-white to-slate-100 py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Hero Section - Elegant Header */}
-        <div className="relative mb-20">
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-purple-600/10 rounded-3xl blur-3xl"></div>
-          <div className="relative bg-white/80 backdrop-blur-sm rounded-3xl p-12 text-center shadow-xl border border-white/50">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mb-6 shadow-lg">
-              <Sparkles className="h-4 w-4 text-white" />
+        {/* Hero Section - Gray 900 Box */}
+        <div className="bg-gray-900 rounded-3xl p-12 mb-16 text-center shadow-xl">
+          <div className="space-y-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full backdrop-blur-sm">
+              <Sparkles className="h-4 w-4 text-yellow-400" />
               <span className="text-sm font-semibold text-white tracking-wide">PRIZE PARADISE</span>
             </div>
             
-            <h2 className="text-5xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-slate-900 to-slate-700 bg-clip-text text-transparent">
-              Level Up & <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Win Big</span>
+            <h2 className="text-5xl md:text-6xl font-bold text-white">
+              Level Up & <span className="text-blue-400">Win Big</span>
             </h2>
             
-            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+            <p className="text-xl text-gray-300 max-w-2xl mx-auto">
               5 Exciting Levels • ₹3.13 CRORE+ Prize Pool • Become a Crorepati
             </p>
             
-            <div className="flex flex-wrap justify-center gap-4 mt-8">
-              <div className="flex items-center gap-2 px-4 py-2 bg-slate-100 rounded-full">
-                <Users className="h-4 w-4 text-blue-600" />
-                <span className="text-sm text-slate-600">2,00,000+ Winners</span>
+            <div className="flex flex-wrap justify-center gap-4 mt-6">
+              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
+                <Users className="h-4 w-4 text-blue-400" />
+                <span className="text-sm text-gray-300">2,00,000+ Winners</span>
               </div>
-              <div className="flex items-center gap-2 px-4 py-2 bg-slate-100 rounded-full">
-                <Calendar className="h-4 w-4 text-purple-600" />
-                <span className="text-sm text-slate-600">Starting 15 April 2026</span>
+              <div className="flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
+                <Calendar className="h-4 w-4 text-purple-400" />
+                <span className="text-sm text-gray-300">Starting 15 April 2026</span>
               </div>
             </div>
           </div>
@@ -256,7 +254,7 @@ export default function PrizeLevels() {
         </div>
       </div>
 
-      {/* All Prizes Modal - Working */}
+      {/* All Prizes Modal */}
       {selectedLevel && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-fadeIn">
           <div className="bg-white rounded-2xl max-w-md w-full p-8 shadow-2xl">
@@ -322,7 +320,7 @@ export default function PrizeLevels() {
         </div>
       )}
 
-      {/* Exam Modal - Working */}
+      {/* Exam Modal */}
       {showExamModal && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-fadeIn">
           <div className="bg-white rounded-2xl max-w-md w-full p-8 shadow-2xl">
