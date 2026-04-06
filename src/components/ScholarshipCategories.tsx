@@ -7,8 +7,8 @@ const categories = [
     id: 'first-category',
     name: "First Category", 
     price: "₹321/-", 
-    color: "#3B82F6",
-    bgLight: "#EFF6FF",
+    color: "#6B7280",
+    bgLight: "#F9FAFB",
     examDate: "15 April 2026",
     seats: "500 Seats"
   },
@@ -16,8 +16,8 @@ const categories = [
     id: 'second-category',
     name: "Second Category", 
     price: "₹421/-", 
-    color: "#10B981",
-    bgLight: "#ECFDF5",
+    color: "#6B7280",
+    bgLight: "#F9FAFB",
     examDate: "16 April 2026",
     seats: "500 Seats"
   },
@@ -25,8 +25,8 @@ const categories = [
     id: 'third-category',
     name: "Third Category", 
     price: "₹521/-", 
-    color: "#8B5CF6",
-    bgLight: "#F5F3FF",
+    color: "#6B7280",
+    bgLight: "#F9FAFB",
     examDate: "17 April 2026",
     seats: "500 Seats"
   },
@@ -37,10 +37,10 @@ export default function ScholarshipCategories() {
     <div id="scholarship-categories" className="bg-white min-h-screen py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Registration Now Open - Simple Banner */}
-        <div className="bg-gray-900 rounded-3xl p-10 mb-16 text-center text-white">
+        {/* Registration Now Open - Gray 900 Banner */}
+        <div className="bg-gray-900 rounded-3xl p-10 mb-16 text-center text-white shadow-xl">
           <div className="space-y-3">
-            <span className="inline-block px-4 py-1 bg-white/10 rounded-full text-sm font-medium tracking-wide">
+            <span className="inline-block px-4 py-1 bg-white/10 rounded-full text-sm font-medium tracking-wide backdrop-blur-sm">
               LIMITED SEATS
             </span>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
@@ -50,15 +50,14 @@ export default function ScholarshipCategories() {
           </div>
         </div>
 
-        {/* Heading - Simple */}
+        {/* Heading Section */}
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-3">
-            <span className="text-gray-900">KK PADHO INDIA</span>
+            <span className="text-gray-800">KK PADHO INDIA</span>
           </h1>
           <p className="text-gray-500 text-lg mb-4">SCHOLARSHIP PROGRAM</p>
-          <div className="w-16 h-0.5 bg-gray-300 mx-auto"></div>
+          <div className="w-16 h-0.5 bg-gray-300 mx-auto rounded-full"></div>
           
-          {/* 3 Categories Badge - Simple */}
           <div className="mt-6">
             <span className="inline-flex items-center gap-2 text-gray-600">
               <span className="text-xl">📚</span>
@@ -67,12 +66,12 @@ export default function ScholarshipCategories() {
           </div>
         </div>
 
-        {/* Categories Grid - Clean Cards */}
+        {/* Categories Grid */}
         <div className="grid md:grid-cols-3 gap-6 mb-20">
           {categories.map((cat) => (
             <div 
               key={cat.id} 
-              className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300"
+              className="group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
             >
               {/* Card Header */}
               <div 
@@ -80,8 +79,7 @@ export default function ScholarshipCategories() {
                 style={{ backgroundColor: cat.bgLight }}
               >
                 <h3 
-                  className="text-xl font-semibold mb-2"
-                  style={{ color: cat.color }}
+                  className="text-xl font-semibold mb-2 text-gray-800"
                 >
                   {cat.name}
                 </h3>
@@ -90,28 +88,28 @@ export default function ScholarshipCategories() {
               
               {/* Card Body */}
               <div className="p-6 text-center">
-                <p className="text-4xl font-bold text-gray-900 mb-2">{cat.price}</p>
+                <p className="text-4xl font-bold text-gray-800 mb-2">{cat.price}</p>
                 <p className="text-gray-400 text-sm mb-6">🎯 {cat.seats}</p>
                 <Link 
                   href={`/scholarship-categories/${cat.id}`}
-                  className="inline-flex items-center justify-center gap-2 w-full px-6 py-2.5 border border-gray-200 rounded-xl text-gray-700 font-medium hover:border-gray-300 hover:bg-gray-50 transition-all"
+                  className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gray-800 text-white font-medium rounded-xl hover:bg-gray-900 transition-all duration-300 group-hover:shadow-lg"
                 >
-                  View Details
-                  <span className="text-lg">→</span>
+                  <span>View Details</span>
+                  <span className="text-lg group-hover:translate-x-1 transition-transform duration-300">→</span>
                 </Link>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Any One Can Take Exam - Clean Banner */}
-        <div className="bg-gray-50 rounded-3xl p-10 text-center">
+        {/* Any One Can Take Exam Banner */}
+        <div className="bg-gray-100 rounded-3xl p-10 text-center hover:shadow-lg transition-all duration-300">
           <div className="space-y-3">
             <span className="text-3xl block">✨</span>
-            <h3 className="text-2xl md:text-3xl font-semibold text-gray-900">
+            <h3 className="text-2xl md:text-3xl font-semibold text-gray-800">
               Any One Can Take The Exam Here!
             </h3>
-            <p className="text-gray-500">
+            <p className="text-gray-600">
               No age limit • No educational qualification required
             </p>
           </div>
