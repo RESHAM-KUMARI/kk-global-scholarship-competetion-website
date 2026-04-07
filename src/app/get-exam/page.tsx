@@ -36,7 +36,6 @@ export default function GetExamLogin() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       <div className="container mx-auto px-4 py-16 max-w-md">
-        {/* Back Button - Top */}
         <div className="mb-4">
           <button
             onClick={() => router.back()}
@@ -69,7 +68,8 @@ export default function GetExamLogin() {
                   setError("");
                 }}
                 placeholder="Enter Email or Phone Number"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400 text-gray-900 bg-white"
+                style={{ color: '#1f2937', backgroundColor: '#ffffff' }}
               />
             </div>
 
@@ -83,7 +83,8 @@ export default function GetExamLogin() {
                   setError("");
                 }}
                 placeholder="Enter Password"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400 text-gray-900 bg-white"
+                style={{ color: '#1f2937', backgroundColor: '#ffffff' }}
               />
             </div>
 
