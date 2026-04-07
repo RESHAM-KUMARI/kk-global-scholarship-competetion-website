@@ -4,13 +4,13 @@ import Image from 'next/image';
 export default function About() {
   // List of directors with their image paths and names
   const directors = [
-    { name: "Bholanath De", image: "/images/directors/bholanath-de.png" },
-    { name: "Bipul Mondal", image: "/images/directors/bipul-mondal.png" },
-    { name: "Afsasur Rahaman Sardar", image: "/images/directors/afsasur-rahaman-sardar.png" },
-    { name: "Anirban Saha", image: "/images/directors/anirban-saha.png" },
-    { name: "Pradip Kumar Goswami", image: "/images/directors/pradip-kumar-goswami.png" },
-    { name: "Jaggu Sahani", image: "/images/directors/jaggu-sahani.png" },
-    { name: "Kiran Mondal", image: "/images/directors/kiran-mondal.png" },
+    { name: "Bholanath De", image: "/images/directors/bholanath-de.png", role: "Director of Operations", color: "from-blue-600 to-blue-500", hoverColor: "hover:from-blue-50 hover:border-blue-200", textColor: "text-blue-600" },
+    { name: "Bipul Mondal", image: "/images/directors/bipul-mondal.png", role: "Director of Finance", color: "from-emerald-600 to-emerald-500", hoverColor: "hover:from-emerald-50 hover:border-emerald-200", textColor: "text-emerald-600" },
+    { name: "Afsasur Rahaman Sardar", image: "/images/directors/afsasur-rahaman-sardar.png", role: "Director of Academics", color: "from-purple-600 to-purple-500", hoverColor: "hover:from-purple-50 hover:border-purple-200", textColor: "text-purple-600" },
+    { name: "Anirban Saha", image: "/images/directors/anirban-saha.png", role: "Technical Director", color: "from-rose-600 to-rose-500", hoverColor: "hover:from-rose-50 hover:border-rose-200", textColor: "text-rose-600" },
+    { name: "Pradip Kumar Goswami", image: "/images/directors/pradip-kumar-goswami.png", role: "Director of Outreach", color: "from-amber-600 to-amber-500", hoverColor: "hover:from-amber-50 hover:border-amber-200", textColor: "text-amber-600" },
+    { name: "Jaggu Sahani", image: "/images/directors/jaggu-sahani.png", role: "Director of Student Affairs", color: "from-cyan-600 to-cyan-500", hoverColor: "hover:from-cyan-50 hover:border-cyan-200", textColor: "text-cyan-600" },
+    { name: "Kiran Mondal", image: "/images/directors/kiran-mondal.png", role: "Director of Development", color: "from-indigo-600 to-indigo-500", hoverColor: "hover:from-indigo-50 hover:border-indigo-200", textColor: "text-indigo-600" },
   ];
 
   return (
@@ -112,19 +112,30 @@ export default function About() {
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
             {directors.map((director, index) => (
-              <div key={index} className="text-center group">
-                <div className="bg-gray-100 rounded-xl p-4 mb-3 flex justify-center group-hover:bg-gray-200 transition-all">
-                  <div className="w-32 h-32 relative rounded-full overflow-hidden bg-gray-300">
+              <div 
+                key={index} 
+                className={`group text-center bg-gradient-to-br ${director.hoverColor} rounded-xl p-5 transition-all duration-300 border border-gray-100 hover:shadow-lg hover:-translate-y-1 cursor-pointer`}
+              >
+                <div className={`w-28 h-28 mx-auto relative rounded-full overflow-hidden bg-gradient-to-br ${director.color} p-0.5 mb-4`}>
+                  <div className="w-full h-full rounded-full overflow-hidden bg-white">
                     <Image
                       src={director.image}
                       alt={director.name}
-                      fill
-                      className="object-cover"
+                      width={112}
+                      height={112}
+                      className="w-full h-full object-cover"
                     />
                   </div>
                 </div>
-                <h3 className="font-semibold text-gray-800 group-hover:text-emerald-700 transition-colors">{director.name}</h3>
-                <p className="text-sm text-gray-500">Director</p>
+                <h3 className={`font-bold text-gray-800 group-hover:${director.textColor} transition-colors text-lg`}>
+                  {director.name}
+                </h3>
+                <p className={`text-sm ${director.textColor} font-medium mt-1`}>{director.role}</p>
+                <div className="flex justify-center gap-1 mt-3">
+                  <div className={`w-1.5 h-1.5 rounded-full ${director.textColor.replace('text-', 'bg-')} opacity-60`}></div>
+                  <div className={`w-1.5 h-1.5 rounded-full ${director.textColor.replace('text-', 'bg-')} opacity-40`}></div>
+                  <div className={`w-1.5 h-1.5 rounded-full ${director.textColor.replace('text-', 'bg-')} opacity-20`}></div>
+                </div>
               </div>
             ))}
           </div>
