@@ -31,7 +31,6 @@ export default function ExamRegistration() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Store registration data
     localStorage.setItem("userRegistrationData", JSON.stringify(formData));
     localStorage.setItem("userType", userType);
     alert("Registration Successful!");
@@ -39,7 +38,7 @@ export default function ExamRegistration() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white py-8">
+    <div className="min-h-screen bg-gray-50 py-8">
       <div className="container mx-auto px-4 max-w-3xl">
         {/* Back Button */}
         <button
@@ -49,7 +48,7 @@ export default function ExamRegistration() {
           ← Back
         </button>
 
-        <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <div className="bg-white rounded-2xl shadow-md p-8">
           <div className="text-center mb-8">
             <h1 className="text-3xl font-bold text-gray-800">Complete Registration</h1>
             <p className="text-gray-500 mt-1">Please fill in your details</p>
@@ -99,7 +98,7 @@ export default function ExamRegistration() {
             {/* Upload Files Button */}
             <div>
               <label className="block text-gray-700 font-medium mb-2">Upload Documents</label>
-              <div className="border-2 border-dashed border-gray-300 rounded-lg p-4 text-center hover:border-emerald-500 transition-all">
+              <div className="border-2 border-dashed border-gray-300 rounded-lg p-4 text-center hover:border-emerald-500 transition-all bg-gray-50">
                 <input type="file" multiple className="w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-emerald-50 file:text-emerald-700 hover:file:bg-emerald-100" />
                 <p className="text-xs text-gray-400 mt-2">Upload photo, documents, certificates (Max 5MB)</p>
               </div>
@@ -114,7 +113,8 @@ export default function ExamRegistration() {
                   value={formData.firstName}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter First Name"
                 />
               </div>
               <div>
@@ -125,7 +125,8 @@ export default function ExamRegistration() {
                   value={formData.lastName}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter Last Name"
                 />
               </div>
             </div>
@@ -139,7 +140,8 @@ export default function ExamRegistration() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter Email"
                 />
               </div>
               <div>
@@ -150,7 +152,8 @@ export default function ExamRegistration() {
                   value={formData.password}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter Password"
                 />
               </div>
             </div>
@@ -162,7 +165,7 @@ export default function ExamRegistration() {
                   name="countryCode"
                   value={formData.countryCode}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 >
                   <option value="+91">+91 (India)</option>
                   <option value="+1">+1 (USA)</option>
@@ -179,7 +182,8 @@ export default function ExamRegistration() {
                   value={formData.phoneNumber}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter Phone Number"
                 />
               </div>
             </div>
@@ -192,7 +196,7 @@ export default function ExamRegistration() {
                 value={formData.dob}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
               />
             </div>
 
@@ -203,7 +207,8 @@ export default function ExamRegistration() {
                 value={formData.address}
                 onChange={handleChange}
                 rows={2}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                placeholder="Enter Address"
               />
             </div>
 
@@ -216,7 +221,8 @@ export default function ExamRegistration() {
                   value={formData.district}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter District"
                 />
               </div>
               <div>
@@ -227,7 +233,8 @@ export default function ExamRegistration() {
                   value={formData.state}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter State"
                 />
               </div>
               <div>
@@ -238,7 +245,8 @@ export default function ExamRegistration() {
                   value={formData.pinCode}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                  placeholder="Enter PIN Code"
                 />
               </div>
             </div>
@@ -251,7 +259,7 @@ export default function ExamRegistration() {
                 value={formData.section}
                 onChange={handleChange}
                 placeholder="e.g., Class 10, Section A"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
               />
             </div>
 
@@ -262,7 +270,8 @@ export default function ExamRegistration() {
                 value={formData.schoolAddress}
                 onChange={handleChange}
                 rows={2}
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                placeholder="Enter School Address"
               />
             </div>
 
@@ -274,7 +283,7 @@ export default function ExamRegistration() {
                 value={formData.aadharNumber}
                 onChange={handleChange}
                 placeholder="12-digit Aadhar Number"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
               />
             </div>
 
@@ -282,7 +291,7 @@ export default function ExamRegistration() {
               type="submit"
               className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-lg transition-all duration-300 mt-4"
             >
-              Login
+              Register
             </button>
           </form>
 
