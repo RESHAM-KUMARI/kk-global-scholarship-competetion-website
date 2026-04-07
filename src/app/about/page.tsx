@@ -51,56 +51,119 @@ export default function About() {
           </p>
         </div>
 
-        {/* Vision Section */}
-        <div className="mb-10">
-          <div className="flex items-center gap-2 mb-4">
-            <div className="w-1 h-6 bg-emerald-500 rounded-full"></div>
-            <h2 className="text-2xl font-bold text-gray-800">Our Vision</h2>
+        {/* Vision & Mission Section */}
+        <div className="grid md:grid-cols-2 gap-8 mb-12">
+          {/* Vision Card */}
+          <div className="group bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6 border border-blue-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-3 mb-5">
+              <div className="w-12 h-12 rounded-lg bg-blue-500 flex items-center justify-center shadow-md">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </div>
+              <h2 className="text-2xl font-bold text-gray-800">Our Vision</h2>
+            </div>
+            <ul className="space-y-4">
+              <li className="flex gap-3">
+                <span className="text-blue-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Equal education for all</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">We envision a future where every child, regardless of their socioeconomic background, has access to quality education that empowers them to build a brighter future.</p>
+                </div>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-blue-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Bridging the digital divide</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">By integrating technology into learning, we aim to connect students in rural and underserved areas with global educational resources.</p>
+                </div>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-blue-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Promoting lifelong learning</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">Our goal is to cultivate a culture of continuous learning, equipping students with the skills needed to thrive in a rapidly evolving world.</p>
+                </div>
+              </li>
+            </ul>
           </div>
-          <ul className="space-y-3 text-gray-600 ml-4">
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Equal education for all:</strong> We envision a future where every child, regardless of their socioeconomic background, has access to quality education that empowers them to build a brighter future.</li>
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Bridging the digital divide:</strong> By integrating technology into learning, we aim to connect students in rural and underserved areas with global educational resources.</li>
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Promoting lifelong learning:</strong> Our goal is to cultivate a culture of continuous learning, equipping students with the skills needed to thrive in a rapidly evolving world.</li>
-          </ul>
-        </div>
 
-        {/* Mission Section */}
-        <div className="mb-12">
-          <div className="flex items-center gap-2 mb-4">
-            <div className="w-1 h-6 bg-emerald-500 rounded-full"></div>
-            <h2 className="text-2xl font-bold text-gray-800">Our Mission</h2>
+          {/* Mission Card */}
+          <div className="group bg-gradient-to-br from-emerald-50 to-teal-50 rounded-xl p-6 border border-emerald-100 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-3 mb-5">
+              <div className="w-12 h-12 rounded-lg bg-emerald-500 flex items-center justify-center shadow-md">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h2 className="text-2xl font-bold text-gray-800">Our Mission</h2>
+            </div>
+            <ul className="space-y-4">
+              <li className="flex gap-3">
+                <span className="text-emerald-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Providing scholarships</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">We offer fully-funded scholarships to students from economically disadvantaged backgrounds, ensuring they have the resources to pursue their education without barriers.</p>
+                </div>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-emerald-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Empowering through mentorship</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">Our mentorship programs connect students with industry experts, guiding them through career planning and skill development.</p>
+                </div>
+              </li>
+              <li className="flex gap-3">
+                <span className="text-emerald-500 font-bold text-xl">✦</span>
+                <div>
+                  <span className="text-gray-800 font-semibold">Enhancing digital literacy</span>
+                  <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">We equip students with essential digital skills to thrive in the modern workforce, closing the gap between education and employment.</p>
+                </div>
+              </li>
+            </ul>
           </div>
-          <ul className="space-y-3 text-gray-600 ml-4">
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Providing scholarships:</strong> We offer fully-funded scholarships to students from economically disadvantaged backgrounds, ensuring they have the resources to pursue their education without barriers.</li>
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Empowering through mentorship:</strong> Our mentorship programs connect students with industry experts, guiding them through career planning and skill development.</li>
-            <li><span className="text-emerald-600 font-bold">◆</span> <strong className="text-gray-800">Enhancing digital literacy:</strong> We equip students with essential digital skills to thrive in the modern workforce, closing the gap between education and employment.</li>
-          </ul>
         </div>
 
         {/* Chairman's Desk */}
-        <div className="mb-12 bg-gray-50 rounded-lg p-6 border border-gray-100">
-          <h2 className="text-2xl font-bold text-gray-800 mb-2 text-center">From the Chairman's Desk</h2>
-          <div className="w-16 h-0.5 bg-emerald-500 mx-auto mb-4"></div>
-          
-          <div className="text-center mb-5">
-            <span className="inline-block bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-medium">
-              🏆 Bharat Gaurav Award & Rashtriya Vikas Ratan Award
-            </span>
-            <p className="text-gray-500 text-xs mt-2">Achieved on 23rd August 2012 from Indian Achievers Forum, New Delhi</p>
+        <div className="mb-12 bg-gray-700 rounded-xl p-8 shadow-xl">
+          <div className="text-center mb-6">
+            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-amber-500/20 mb-4">
+              <svg className="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+              </svg>
+            </div>
+            <h2 className="text-3xl font-bold text-white mb-2">From the Chairman's Desk</h2>
+            <div className="w-20 h-0.5 bg-amber-500 mx-auto"></div>
           </div>
           
-          <p className="text-gray-700 leading-relaxed mb-3">
-            Our Honourable Founder, Chairman, CEO Cum Managing Director <strong className="text-emerald-700">Mr. Md. K. Khan Sir</strong> is the proud recipient of the Bharat Gaurav Award and Rashtriya Vikas Ratan Award, achieved on 23rd August 2012 from the Indian Achievers Forum, New Delhi.
-          </p>
-          <p className="text-gray-600 leading-relaxed mb-3">
-            He is a great achiever and a relentless force working towards propelling India into the forefront of the 21st Century. An ICON, a visionary, and a true leader, Mr. Khan has the unique capability to think out of the box.
-          </p>
-          <p className="text-gray-600 leading-relaxed">
-            With immense knowledge and experience across almost every field of life, he consistently delivers outstanding results. His brilliant mind and high IQ empower him to complete any project efficiently within a remarkably short span of time.
-          </p>
-          <div className="mt-4 pt-3 border-t border-gray-200 text-right">
-            <p className="text-emerald-700 font-medium">— Md. K. Khan</p>
-            <p className="text-gray-400 text-sm">Founder, Chairman, CEO & Managing Director</p>
+          <div className="text-center mb-6">
+            <div className="inline-flex flex-wrap justify-center gap-2">
+              <span className="bg-amber-500/20 text-amber-400 px-3 py-1.5 rounded-lg text-sm font-medium border border-amber-500/30">
+                🏆 Bharat Gaurav Award
+              </span>
+              <span className="bg-amber-500/20 text-amber-400 px-3 py-1.5 rounded-lg text-sm font-medium border border-amber-500/30">
+                🏅 Rashtriya Vikas Ratan Award
+              </span>
+            </div>
+            <p className="text-gray-400 text-sm mt-2">Achieved on 23rd August 2012 from Indian Achievers Forum, New Delhi</p>
+          </div>
+          
+          <div className="space-y-4 text-gray-300 leading-relaxed">
+            <p>
+              Our Honourable Founder, Chairman, CEO Cum Managing Director <span className="text-amber-400 font-semibold">Mr. Md. K. Khan Sir</span> is the proud recipient of the Bharat Gaurav Award and Rashtriya Vikas Ratan Award, achieved on 23rd August 2012 from the Indian Achievers Forum, New Delhi.
+            </p>
+            <p>
+              He is a great achiever and a relentless force working towards propelling India into the forefront of the 21st Century. An ICON, a visionary, and a true leader, Mr. Khan has the unique capability to think out of the box.
+            </p>
+            <p>
+              With immense knowledge and experience across almost every field of life, he consistently delivers outstanding results. His brilliant mind and high IQ empower him to complete any project efficiently within a remarkably short span of time.
+            </p>
+          </div>
+          
+          <div className="mt-6 pt-4 border-t border-gray-700 text-right">
+            <p className="text-amber-400 font-medium text-lg">— Md. K. Khan</p>
+            <p className="text-gray-500 text-sm">Founder, Chairman, CEO & Managing Director</p>
           </div>
         </div>
 
