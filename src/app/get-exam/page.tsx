@@ -69,7 +69,7 @@ export default function GetExamLogin() {
                   setError("");
                 }}
                 placeholder="Enter Email or Phone Number"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400"
               />
             </div>
 
@@ -83,7 +83,7 @@ export default function GetExamLogin() {
                   setError("");
                 }}
                 placeholder="Enter Password"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent"
+                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent placeholder-gray-400"
               />
             </div>
 
