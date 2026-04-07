@@ -86,17 +86,11 @@ export default function Login() {
               />
             </div>
 
-            <button
-              type="submit"
-              className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-lg transition-all mt-4"
-            >
-              Check User
-            </button>
           </form>
 
           <div className="mt-4 text-center">
             <button
-              onClick={() => router.push("/get-exam-login")}
+              onClick={() => router.push("/exam-registration")}
               className="text-emerald-600 hover:text-emerald-700 text-sm font-medium"
             >
               User Login

@@ -290,7 +290,7 @@ export default function ExamRegistration() {
             <p className="text-gray-500 text-sm">
               Already have an account?{" "}
               <button
-                onClick={() => router.push("/get-exam-login")}
+                onClick={() => router.push("/login")}
                 className="text-emerald-600 hover:text-emerald-700 font-medium"
               >
                 Sign In
