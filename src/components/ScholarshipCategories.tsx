@@ -6,30 +6,30 @@ const categories = [
   { 
     id: 'first-category',
     name: "First Category", 
-    price: "₹321/-", 
-    color: "#6B7280",
-    bgLight: "#F9FAFB",
-    examDate: "15 April 2026",
-    seats: "500 Seats"
+    price: "₹333/-", 
+    color: "#101010",
+    bgLight: "#0f1011",
+    examDate: "For Govt.Students",
+    seats: "Limited Seats"
   },
   { 
     id: 'second-category',
     name: "Second Category", 
-    price: "₹421/-", 
-    color: "#6B7280",
+    price: "₹444/-", 
+    color: "gray-900",
     bgLight: "#F9FAFB",
-    examDate: "16 April 2026",
-    seats: "500 Seats"
+    examDate: "For Private Students",
+    seats: "Limited Seats"
   },
   { 
     id: 'third-category',
     name: "Third Category", 
-    price: "₹521/-", 
+    price: "₹555/-", 
     color: "#6B7280",
     bgLight: "#F9FAFB",
-    examDate: "17 April 2026",
-    seats: "500 Seats"
-  },
+    examDate: "For Public",
+    seats: "Limited Seats"
+  }
 ];
 
 export default function ScholarshipCategories() {
@@ -89,7 +89,7 @@ export default function ScholarshipCategories() {
               {/* Card Body */}
               <div className="p-6 text-center">
                 <p className="text-4xl font-bold text-gray-800 mb-2">{cat.price}</p>
-                <p className="text-gray-400 text-sm mb-6">🎯 {cat.seats}</p>
+                <p className="text-gray-800 text-sm mb-6">🎯 {cat.seats}</p>
                 <Link 
                   href={`/scholarship-categories/${cat.id}`}
                   className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gray-800 text-white font-medium rounded-xl hover:bg-gray-900 transition-all duration-300 group-hover:shadow-lg"

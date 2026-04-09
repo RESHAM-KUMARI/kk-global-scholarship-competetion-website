@@ -58,11 +58,11 @@ export default function AwardSection() {
           
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
             <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-              SCHOLARSHIP NATIONAL CUP
+              GLOBAL COMPETITION FOR SCHOLARSHIP 
             </span>
           </h1>
           
-          <p className="text-lg text-gray-600">
+          <p className="text-2xl text-green-600">
             Recognition by Govt. of India
           </p>
           
